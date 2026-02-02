@@ -1,0 +1,1 @@
+Просто через docker-compose up --build. Удалите users.csv для проверки функционала. переименовать .env.example и вставить в него redis://redis:6379/0
